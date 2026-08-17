@@ -53,6 +53,6 @@ To develop a basic NLP-based customer service chatbot capable of responding to f
 - Database integration for dynamic responses
 - Voice-enabled chatbot support
 
-## 👨Machine Learning Developerya Nagwani**  
+## 👨Machine Learning Developer Sanya Nagwani**  
 B.Tech CSE (AI & ML)  
 Haridwar University
